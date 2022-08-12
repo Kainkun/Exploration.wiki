@@ -1,0 +1,58 @@
+- Gameplay
+    - sable
+    - a short hike [[Crafting A Tiny Open World: A Short Hike Postmortem - YouTube](https://www.youtube.com/watch?v=ZW8gWgpptI8)](https://www.youtube.com/watch?v=ZW8gWgpptI8)
+    - outer wilds
+    - umurangi generation
+    - supraland (not the main linear gameplay but the exploring of hidden areas)
+    - mirrors edge
+    - grow home
+    - JazzPunk
+- Environment/Level Design
+    - JazzPunk
+    - prey
+        - big hubworld connecting a several smaller, more goal oriented hub world
+    - dishonored
+    - bioshock
+    - portal
+    - control
+    - close to the sun
+    - Deus Ex: Mankind Divided
+    - Hitman?
+    - rime?
+    - Malls?
+    - Theme parks
+        - [["Everything I learned about Level Design, I Learned from Disneyland" Scott Rogers, Walt Disney - YouTube](https://www.youtube.com/watch?v=P4uPwhSqW8Q)](https://www.youtube.com/watch?v=P4uPwhSqW8Q)
+        - tom sawyer finding treasure with little stories
+        - Fun little interactive things that dont serve the plot but add world building
+        - Toon town
+    - Meow Wolf
+    - [[Greg Girard](http://www.greggirard.com/)](http://www.greggirard.com/)
+- Story
+    - JazzPunk
+    - gone home
+    - what remains of edith finch
+    - firewatch
+    - tacoma
+- Aestetic
+    - void bastards
+    - job simulator
+    - [[SENTRY on Steam (steampowered.com)](https://store.steampowered.com/app/1252680/SENTRY/)](https://store.steampowered.com/app/1252680/SENTRY/)
+- Tonally Chaotic
+    - JazzPunk
+    - Keeping contrasting tones seperate is generally the way to go
+    - But you can use dissonance to your advantage
+    - Yakuza
+    - Disco Elysium
+    - Pyre?
+    - Borderlands
+- abzu, journey
+- Jurassic World Aftermath
+- amnesia, layers of fear
+- stanley parable, the beginners guide, Dr. Langeskov
+- subnautica
+- obduction
+- death stranding?
+- urban exploration
+- Alba: a Wildlife Adventure?
+- Ether One
+- INFRA
