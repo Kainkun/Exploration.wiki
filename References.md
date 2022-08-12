@@ -1,6 +1,6 @@
 - Gameplay
     - sable
-    - a short hike [Crafting A Tiny Open World: A Short Hike Postmortem](www.youtube.com/watch?v=ZW8gWgpptI8)
+        - a short hike [Crafting A Tiny Open World: A Short Hike Postmortem](www.youtube.com/watch?v=ZW8gWgpptI8)
     - outer wilds
     - umurangi generation
     - supraland (not the main linear gameplay but the exploring of hidden areas)
@@ -10,9 +10,9 @@
 - Environment/Level Design
     - JazzPunk
     - prey
-        - big hubworld connecting a several smaller, more goal oriented hub world
+        - big hub world connecting a several smaller, more goal oriented hub world
     - dishonored
-    - bioshock
+    - Bioshock
     - portal
     - control
     - close to the sun
@@ -23,17 +23,17 @@
     - Theme parks
         - ["Everything I learned about Level Design, I Learned from Disneyland" Scott Rogers, Walt Disney
         - tom sawyer finding treasure with little stories
-        - Fun little interactive things that dont serve the plot but add world building
+        - Fun little interactive things that don't serve the plot but add world building
         - Toon town
     - Meow Wolf
     - [Greg Girard](http://www.greggirard.com/)
 - Story
     - JazzPunk
     - gone home
-    - what remains of edith finch
+    - what remains of Edith finch
     - firewatch
-    - tacoma
-- Aestetic
+    - Tacoma
+- Aesthetic
     - void bastards
     - job simulator
     - [SENTRY on Steam (steampowered.com)](https://store.steampowered.com/app/1252680/SENTRY/)]
