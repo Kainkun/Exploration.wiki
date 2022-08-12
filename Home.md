@@ -1,7 +1,5 @@
 Welcome to the Sci-fi Exploration Game wiki
 
-[Full Game Design Document](https://shimmering-bell-4c1.notion.site/First-Person-Exploration-Game-f55cfa32112d45c6ad1589c1d34e2833)
-
 ***
 
 ## Summary
