@@ -17,7 +17,7 @@ A short hike meets Prey
 - tight pacing to make sure the player never gets bored
 - clear goals to make sure players don't feel stuck
 
-**Level Design:** Immersive sim level design with a focus on exploration instead of combat
+**Levels:** Immersive sim level design with a focus on exploration instead of combat
 
 - Environmental Storytelling
 - A place that feels lived in
