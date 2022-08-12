@@ -2,7 +2,7 @@ Welcome to the Sci-fi Exploration Game wiki
 
 ***
 
-### Summary
+## Summary
 A short hike meets Prey
 
 **AESTHETIC:** simple graphics, wacky, fantastical, sometimes spooky
@@ -29,7 +29,7 @@ A short hike meets Prey
 - Firewatch made sure you were taking part in the story instead of just revealing was previously happened. You were causing things and things were happening to you
 
 
-### References
+## References
 - Gameplay
     - sable
         - a short hike [Crafting A Tiny Open World: A Short Hike Postmortem](www.youtube.com/watch?v=ZW8gWgpptI8)
