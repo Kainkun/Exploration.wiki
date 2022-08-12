@@ -1,4 +1,4 @@
-Welcome to the Exploration Game wiki!
+Welcome to the Sci-fi Exploration Game wiki!
 
 A short hike meets Prey
 
