@@ -5,7 +5,7 @@ Welcome to the Sci-fi Exploration Game wiki
 ## Summary
 A short hike meets Prey
 
-**AESTHETIC:** simple graphics, wacky, fantastical, sometimes spooky
+*AESTHETIC:* simple graphics, wacky, fantastical, sometimes spooky
 
 - Easier to suspend disbelief
 - Easier to write for
